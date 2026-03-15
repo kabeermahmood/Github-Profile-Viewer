@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GitHub Profile Viewer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>GitHub Profile Viewer</h1>
+
+      <div class="search-box">
+        <input
+          type="text"
+          id="username-input"
+          placeholder="Enter GitHub username..."
+          autocomplete="off"
+        />
+        <button id="search-btn">Search</button>
+      </div>
+
+      <!-- Loading State -->
+      <div id="loading-section" class="loading hidden">
+        <div class="spinner"></div>
+        <p>Searching...</p>
+      </div>
+
+      <!-- Error State -->
+      <div id="error-section" class="error-box hidden">
+        <p id="error-message"></p>
+      </div>
+
+      <!-- Profile Display -->
+      <div id="profile-section" class="profile hidden">
+        <img id="avatar" class="avatar" src="" alt="" />
+        <p id="name" class="name"></p>
+        <p id="username" class="username"></p>
+        <p id="bio" class="bio"></p>
+        <p id="location" class="location"></p>
+
+        <div class="stats">
+          <div class="stat-box">
+            <span id="repos-count" class="count">0</span>
+            <span class="label">Repos</span>
+          </div>
+          <div class="stat-box">
+            <span id="followers-count" class="count">0</span>
+            <span class="label">Followers</span>
+          </div>
+          <div class="stat-box">
+            <span id="following-count" class="count">0</span>
+            <span class="label">Following</span>
+          </div>
+        </div>
+
+        <h2 class="repos-heading">Recent Repositories</h2>
+        <div id="repos-list" class="repos-list"></div>
+      </div>
+    </div>
+
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>
